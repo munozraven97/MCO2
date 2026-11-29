@@ -121,7 +121,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: '#F4F6F8',
-    padding: 20
+    padding: 21
   },
   heading: {
     fontSize: 28,
