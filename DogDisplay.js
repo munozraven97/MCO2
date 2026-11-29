@@ -124,7 +124,7 @@ const styles = StyleSheet.create({
     padding: 21
   },
   heading: {
-    fontSize: 28,
+    fontSize: 29,
     fontWeight: 'bold',
     color: '#263746'
   },
