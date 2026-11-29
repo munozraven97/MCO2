@@ -16,7 +16,7 @@ export default function App() {
         <Tab.Navigator
           screenOptions={{
             headerShown: false,
-            tabBarActiveTintColor: '#3B82F6',
+            tabBarActiveTintColor: '#adbacf',
             tabBarInactiveTintColor: '#94A3B8'
           }}
         >
