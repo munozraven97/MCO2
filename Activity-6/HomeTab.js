@@ -62,7 +62,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 28,
     fontWeight: 'bold',
-    marginBottom: 8
+    marginBottom: 9
   },
   description: {
     fontSize: 15,
