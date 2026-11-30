@@ -78,7 +78,7 @@ const styles = StyleSheet.create({
   },
   card: {
     padding: 20,
-    borderRadius: 12,
+    borderRadius: 13,
     elevation: 3
   },
   row: {
