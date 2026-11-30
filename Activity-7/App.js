@@ -224,7 +224,7 @@ const styles = StyleSheet.create({
   },
   subtitle: {
     color: '#778899',
-    marginTop: 5,
+    marginTop: 6,
     marginBottom: 20
   },
   inputCard: {
