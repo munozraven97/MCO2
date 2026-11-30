@@ -152,7 +152,7 @@ const styles = StyleSheet.create({
     fontSize: 23,
     fontWeight: 'bold',
     color: '#263746',
-    marginBottom: 15
+    marginBottom: 16
   },
   label: {
     fontSize: 15,
