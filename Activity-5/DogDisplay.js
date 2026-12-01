@@ -181,6 +181,6 @@ const styles = StyleSheet.create({
     color: '#99A3AD',
     fontSize: 12,
     marginTop: 25,
-    marginBottom: 15
+    marginBottom: 20
   }
 });
