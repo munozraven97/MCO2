@@ -149,7 +149,7 @@ const styles = StyleSheet.create({
     padding: 18
   },
   breedName: {
-    fontSize: 23,
+    fontSize: 24,
     fontWeight: 'bold',
     color: '#263746',
     marginBottom: 16
