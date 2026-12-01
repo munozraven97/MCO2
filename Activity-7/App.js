@@ -270,7 +270,7 @@ const styles = StyleSheet.create({
     marginBottom: 12
   },
   list: {
-    paddingBottom: 25
+    paddingBottom: 26
   },
   noteCard: {
     backgroundColor: '#FFFFFF',
