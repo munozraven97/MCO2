@@ -22,7 +22,7 @@ export default function HomeTab() {
         styles.title,
         { color: isDark ? '#FFFFFF' : '#1E293B' }
       ]}>
-        Welcome Home!
+        Welcome To my Home!
       </Text>
 
       <Text style={[
