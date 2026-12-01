@@ -230,7 +230,7 @@ const styles = StyleSheet.create({
   inputCard: {
     backgroundColor: '#FFFFFF',
     padding: 15,
-    borderRadius: 12,
+    borderRadius: 13,
     marginBottom: 20,
     elevation: 2
   },
