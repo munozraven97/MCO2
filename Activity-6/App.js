@@ -17,7 +17,7 @@ export default function App() {
           screenOptions={{
             headerShown: false,
             tabBarActiveTintColor: '#adbacf',
-            tabBarInactiveTintColor: '#94A3B8'
+            tabBarInactiveTintColor: '#12315c'
           }}
         >
           <Tab.Screen
